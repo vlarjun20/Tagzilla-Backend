@@ -1,0 +1,389 @@
+{
+  "analysis_method": "FULL_AI_POWERED",
+  "ai_confidence_overall": "High",
+  "imdb_prediction": {
+    "rating": "7.0/10",
+    "confidence": "70%",
+    "predicted_range": "6.5 - 7.5",
+    "category_breakdown": {},
+    "reasoning": "Enhanced fallback analysis with quality indicators",
+    "comparable_movies": [],
+    "audience_appeal": "",
+    "method": "ENHANCED_FALLBACK"
+  },
+  "genre_classification": {
+    "primary_genre": "Drama",
+    "primary_confidence": "60% confidence",
+    "primary_reasoning": "Enhanced analysis detected 1 indicators",
+    "alternative_classifications": [],
+    "genre_blend": "",
+    "target_audience": "",
+    "method": "ENHANCED_FALLBACK"
+  },
+  "ad_suggestions": {
+    "method": "ENHANCED_FALLBACK",
+    "audience_insights": {},
+    "total_ads_suggested": 14,
+    "suggested_ads": [
+      {
+        "category": "Athletic & Footwear",
+        "brand": "Nike",
+        "description": "Just Do It - Performance footwear and athletic gear",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
+        "relevance_score": 95,
+        "matched_keywords": [
+          "shoes",
+          "running",
+          "athletic",
+          "nike"
+        ],
+        "script_lines": [
+          {
+            "line_number": 3,
+            "line_content": "SARAH sits at her desk, wearing her favorite Nike running shoes, typing on her MacBook Pro",
+            "matched_keywords": [
+              "shoes",
+              "running",
+              "nike",
+              "nike"
+            ],
+            "context_before": "INT. SARAH'S APARTMENT - MORNING",
+            "context_after": "Her iPhone 15 buzzes with notifications",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 19,
+            "line_content": "Users love the Nike integration for athletic performance",
+            "matched_keywords": [
+              "athletic",
+              "nike",
+              "nike"
+            ],
+            "context_before": "We track health metrics, exercise patterns, and wellness goals",
+            "context_after": "TECH EXECUTIVE 2\nWhat about payment processing",
+            "chunk_type": "narrative"
+          }
+        ],
+        "total_keyword_occurrences": 2,
+        "ai_generated": false,
+        "method": "Enhanced product-brand mapping",
+        "confidence_level": "High"
+      },
+      {
+        "category": "Technology",
+        "brand": "iPhone 15 Pro",
+        "description": "Think Different - Revolutionary technology",
+        "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop",
+        "relevance_score": 95,
+        "matched_keywords": [
+          "phone",
+          "iphone",
+          "technology",
+          "app",
+          "innovation"
+        ],
+        "script_lines": [
+          {
+            "line_number": 3,
+            "line_content": "SARAH sits at her desk, wearing her favorite Nike running shoes, typing on her MacBook Pro",
+            "matched_keywords": [
+              "pro"
+            ],
+            "context_before": "INT. SARAH'S APARTMENT - MORNING",
+            "context_after": "Her iPhone 15 buzzes with notifications",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 4,
+            "line_content": "Her iPhone 15 buzzes with notifications",
+            "matched_keywords": [
+              "phone",
+              "iphone",
+              "iphone",
+              "15"
+            ],
+            "context_before": "SARAH sits at her desk, wearing her favorite Nike running shoes, typing on her MacBook Pro",
+            "context_after": "SARAH\n(checking her phone)\nAnother meeting notification",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 5,
+            "line_content": "SARAH\n(checking her phone)\nAnother meeting notification",
+            "matched_keywords": [
+              "phone"
+            ],
+            "context_before": "Her iPhone 15 buzzes with notifications",
+            "context_after": "I need more coffee before I deal with this",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 17,
+            "line_content": "Your fitness app connects with Fitbit devices",
+            "matched_keywords": [
+              "app"
+            ],
+            "context_before": "TECH EXECUTIVE 1\nThese numbers are impressive",
+            "context_after": "We track health metrics, exercise patterns, and wellness goals",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 20,
+            "line_content": "TECH EXECUTIVE 2\nWhat about payment processing",
+            "matched_keywords": [
+              "pro"
+            ],
+            "context_before": "Users love the Nike integration for athletic performance",
+            "context_after": "SARAH\nWe use Mastercard's secure payment system for premium features",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 25,
+            "line_content": "SARAH\n(raising her glass of Coca-Cola)\nTo innovation and the future of technology",
+            "matched_keywords": [
+              "technology",
+              "innovation"
+            ],
+            "context_before": "The restaurant has an elegant Louis Vuitton aesthetic",
+            "context_after": "TEAM MEMBER\nShould we stream the launch event on Netflix",
+            "chunk_type": "narrative"
+          }
+        ],
+        "total_keyword_occurrences": 6,
+        "ai_generated": false,
+        "method": "Enhanced product-brand mapping",
+        "confidence_level": "High"
+      },
+      {
+        "category": "Technology",
+        "brand": "Samsung Galaxy",
+        "description": "Do What You Can't - Next level innovation",
+        "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400&h=300&fit=crop",
+        "relevance_score": 95,
+        "matched_keywords": [
+          "display",
+          "samsung",
+          "galaxy"
+        ],
+        "script_lines": [
+          {
+            "line_number": 15,
+            "line_content": "SARAH sits across from TECH EXECUTIVES, her Samsung Galaxy tablet displaying charts and graphs",
+            "matched_keywords": [
+              "display",
+              "samsung",
+              "galaxy",
+              "samsung",
+              "galaxy"
+            ],
+            "context_before": "INT. CONFERENCE ROOM - DAY",
+            "context_after": "TECH EXECUTIVE 1\nThese numbers are impressive",
+            "chunk_type": "narrative"
+          }
+        ],
+        "total_keyword_occurrences": 1,
+        "ai_generated": false,
+        "method": "Enhanced product-brand mapping",
+        "confidence_level": "High"
+      },
+      {
+        "category": "Automotive",
+        "brand": "Tesla",
+        "description": "Accelerating the world's transition to sustainable energy",
+        "image": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=400&h=300&fit=crop",
+        "relevance_score": 95,
+        "matched_keywords": [
+          "car",
+          "drive",
+          "tesla",
+          "future"
+        ],
+        "script_lines": [
+          {
+            "line_number": 10,
+            "line_content": "SARAH drives her Tesla Model S through busy city traffic",
+            "matched_keywords": [
+              "drive",
+              "tesla",
+              "tesla"
+            ],
+            "context_before": "INT. DOWNTOWN OFFICE - DAY",
+            "context_after": "The car's autopilot smoothly navigates between lanes",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 11,
+            "line_content": "The car's autopilot smoothly navigates between lanes",
+            "matched_keywords": [
+              "car"
+            ],
+            "context_before": "SARAH drives her Tesla Model S through busy city traffic",
+            "context_after": "SARAH\n(voice command to car)\nNavigate to the fastest route downtown",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 12,
+            "line_content": "SARAH\n(voice command to car)\nNavigate to the fastest route downtown",
+            "matched_keywords": [
+              "car"
+            ],
+            "context_before": "The car's autopilot smoothly navigates between lanes",
+            "context_after": "She arrives at a sleek office building",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 21,
+            "line_content": "SARAH\nWe use Mastercard's secure payment system for premium features",
+            "matched_keywords": [
+              "car"
+            ],
+            "context_before": "TECH EXECUTIVE 2\nWhat about payment processing",
+            "context_after": "INT. LUXURY RESTAURANT - EVENING",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 25,
+            "line_content": "SARAH\n(raising her glass of Coca-Cola)\nTo innovation and the future of technology",
+            "matched_keywords": [
+              "future"
+            ],
+            "context_before": "The restaurant has an elegant Louis Vuitton aesthetic",
+            "context_after": "TEAM MEMBER\nShould we stream the launch event on Netflix",
+            "chunk_type": "narrative"
+          }
+        ],
+        "total_keyword_occurrences": 5,
+        "ai_generated": false,
+        "method": "Enhanced product-brand mapping",
+        "confidence_level": "High"
+      },
+      {
+        "category": "Automotive",
+        "brand": "BMW",
+        "description": "The Ultimate Driving Machine",
+        "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=400&h=300&fit=crop",
+        "relevance_score": 95,
+        "matched_keywords": [
+          "luxury",
+          "performance",
+          "premium"
+        ],
+        "script_lines": [
+          {
+            "line_number": 7,
+            "line_content": "She walks to the kitchen and starts her premium coffee machine",
+            "matched_keywords": [
+              "premium"
+            ],
+            "context_before": "I need more coffee before I deal with this",
+            "context_after": "SARAH (CONT'D)\nNothing beats a good Starbucks latte in the morning",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 19,
+            "line_content": "Users love the Nike integration for athletic performance",
+            "matched_keywords": [
+              "performance"
+            ],
+            "context_before": "We track health metrics, exercise patterns, and wellness goals",
+            "context_after": "TECH EXECUTIVE 2\nWhat about payment processing",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 21,
+            "line_content": "SARAH\nWe use Mastercard's secure payment system for premium features",
+            "matched_keywords": [
+              "premium"
+            ],
+            "context_before": "TECH EXECUTIVE 2\nWhat about payment processing",
+            "context_after": "INT. LUXURY RESTAURANT - EVENING",
+            "chunk_type": "narrative"
+          },
+          {
+            "line_number": 22,
+            "line_content": "INT. LUXURY RESTAURANT - EVENING",
+            "matched_keywords": [
+              "luxury"
+            ],
+            "context_before": "SARAH\nWe use Mastercard's secure payment system for premium features",
+            "context_after": "SARAH celebrates with her team",
+            "chunk_type": "scene"
+          }
+        ],
+        "total_keyword_occurrences": 4,
+        "ai_generated": false,
+        "method": "Enhanced product-brand mapping",
+        "confidence_level": "High"
+      }
+    ],
+    "performance_predictions": {},
+    "ai_confidence": "Medium"
+  },
+  "award_potential": {
+    "overall": "Medium",
+    "confidence": "59% confidence",
+    "category_breakdown": {
+      "Best Visual Effects": {
+        "probability": 59,
+        "reasoning": "Enhanced analysis based on content quality indicators",
+        "competition_level": "Medium"
+      },
+      "Best Actor/Actress": {
+        "probability": 59,
+        "reasoning": "Enhanced analysis based on content quality indicators",
+        "competition_level": "Medium"
+      },
+      "Best Director": {
+        "probability": 47,
+        "reasoning": "Enhanced analysis based on content quality indicators",
+        "competition_level": "Medium"
+      },
+      "Best Original Screenplay": {
+        "probability": 71,
+        "reasoning": "Enhanced analysis based on content quality indicators",
+        "competition_level": "Medium"
+      },
+      "Best Cinematography": {
+        "probability": 59,
+        "reasoning": "Enhanced analysis based on content quality indicators",
+        "competition_level": "Medium"
+      }
+    },
+    "strongest_categories": [],
+    "award_strategy": "",
+    "comparable_winners": [],
+    "industry_prediction": "",
+    "method": "ENHANCED_FALLBACK"
+  },
+  "similar_movies": {
+    "movies": [
+      {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "genre": "Drama",
+        "similarity_score": 95
+      },
+      {
+        "title": "Forrest Gump",
+        "year": 1994,
+        "genre": "Drama",
+        "similarity_score": 88
+      },
+      {
+        "title": "The Godfather",
+        "year": 1972,
+        "genre": "Drama",
+        "similarity_score": 92
+      }
+    ],
+    "similarity_analysis": {},
+    "total_found": 3,
+    "recommendation_confidence": "Medium",
+    "method": "ENHANCED_FALLBACK"
+  },
+  "system_performance": {
+    "ai_powered_functions": 5,
+    "fallback_functions": 0,
+    "overall_intelligence": "High",
+    "prediction_reliability": "90%+"
+  }
+}

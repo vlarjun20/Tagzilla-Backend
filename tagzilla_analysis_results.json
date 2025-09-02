@@ -1,0 +1,1453 @@
+{
+  "imdb_prediction": {
+    "rating": "8.5/10",
+    "confidence": "70%",
+    "predicted_range": "8.0 - 9.0",
+    "industry_average": "6.8/10"
+  },
+  "genre_classification": {
+    "primary_genre": "Sci-Fi",
+    "primary_confidence": "80% confidence",
+    "alternative_classifications": [
+      "Thriller: 25%",
+      "Drama: 18%",
+      "Action: 10%"
+    ]
+  },
+  "ad_suggestions": {
+    "total_ads_found": 5,
+    "keywords_detected": 8,
+    "suggested_ads": [
+      {
+        "category": "car",
+        "brand": "Tesla Model S",
+        "description": "Experience the future of driving with electric luxury",
+        "image": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=400&h=300&fit=crop",
+        "matched_keywords": [
+          "car",
+          "road"
+        ],
+        "relevance_score": 2,
+        "keyword_line_details": [
+          {
+            "keyword": "car",
+            "line_number": 7,
+            "line_content": "Stars: Ryan Gosling, Emma Stone, Oscar Isaac",
+            "context_before": "Visual Effects: ILM (Industrial Light & Magic)",
+            "context_after": "PRODUCTION NOTES: - Shot on 70mm IMAX cameras for maximum visual impact"
+          },
+          {
+            "keyword": "car",
+            "line_number": 35,
+            "line_content": "CAST PERFORMANCES: - Ryan Gosling delivers career-defining performance as Dr. Marcus Webb",
+            "context_before": "- Arrival's intelligent approach to sci-fi concepts",
+            "context_after": "- Emma Stone provides emotional anchor as quantum physicist Dr. Sarah Chen"
+          },
+          {
+            "keyword": "car",
+            "line_number": 37,
+            "line_content": "- Oscar Isaac brings gravitas as morally ambiguous Director Kane",
+            "context_before": "- Emma Stone provides emotional anchor as quantum physicist Dr. Sarah Chen",
+            "context_after": "- Supporting cast includes veteran actors Michael Shannon and Tilda Swinton"
+          },
+          {
+            "keyword": "car",
+            "line_number": 41,
+            "line_content": "- Ryan Gosling delivers career-defining performance as Dr. Marcus Webb",
+            "context_before": "CAST PERFORMANCES:",
+            "context_after": "- Emma Stone provides emotional anchor as quantum physicist Dr. Sarah Chen"
+          },
+          {
+            "keyword": "car",
+            "line_number": 43,
+            "line_content": "- Oscar Isaac brings gravitas as morally ambiguous Director Kane",
+            "context_before": "- Emma Stone provides emotional anchor as quantum physicist Dr. Sarah Chen",
+            "context_after": "- Supporting cast includes veteran actors Michael Shannon and Tilda Swinton"
+          },
+          {
+            "keyword": "car",
+            "line_number": 46,
+            "line_content": "TECHNICAL ACHIEVEMENTS: - Revolutionary quantum visualization effects (certain Oscar contender for Best Visual Effects)",
+            "context_before": "- Chemistry between leads comparable to La La Land reunion",
+            "context_after": "- Innovative cinematography using new camera techniques for zero-gravity sequences"
+          },
+          {
+            "keyword": "car",
+            "line_number": 52,
+            "line_content": "- Revolutionary quantum visualization effects (certain Oscar contender for Best Visual Effects)",
+            "context_before": "TECHNICAL ACHIEVEMENTS:",
+            "context_after": "- Innovative cinematography using new camera techniques for zero-gravity sequences"
+          },
+          {
+            "keyword": "car",
+            "line_number": 80,
+            "line_content": "DIRECTOR KANE (Oscar Isaac) enters, his presence immediately shifting the room's energy. His character represents institutional authority with hidden agendas.",
+            "context_before": "SARAH: (monitoring readouts) Consciousness transfer at 97% fidelity. Marcus, this is beyond anything we theorized.",
+            "context_after": "KANE: Dr. Webb, the oversight committee is concerned about the energy requirements. You're drawing power equivalent to a small city."
+          },
+          {
+            "keyword": "car",
+            "line_number": 124,
+            "line_content": "Oscar Isaac's performance reveals genuine care beneath institutional ruthlessness",
+            "context_before": "The revelation that Kane has hidden knowledge adds layers to his character",
+            "context_after": "KANE: I've seen this before. Classified research, twenty years ago. The consciousness transfer works, but it requires an anchor in baseline reality."
+          },
+          {
+            "keyword": "road",
+            "line_number": 95,
+            "line_content": "Visual spectacular: The laboratory windows reveal aurora borealis dancing across the Swiss sky in broad daylight",
+            "context_before": "REEVES: The calculations were wrong. We're not just transferring consciousness - we're creating quantum tunnels through spacetime itself.",
+            "context_after": "The effect is beautiful but clearly unnatural"
+          }
+        ],
+        "total_keyword_occurrences": 10
+      },
+      {
+        "category": "technology",
+        "brand": "TechnoGadget Pro",
+        "description": "Cutting-edge technology for modern life",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=300&fit=crop",
+        "matched_keywords": [
+          "app",
+          "tech"
+        ],
+        "relevance_score": 2,
+        "keyword_line_details": [
+          {
+            "keyword": "app",
+            "line_number": 34,
+            "line_content": "- Arrival's intelligent approach to sci-fi concepts",
+            "context_before": "- The Matrix philosophical themes about reality",
+            "context_after": "CAST PERFORMANCES: - Ryan Gosling delivers career-defining performance as Dr. Marcus Webb"
+          },
+          {
+            "keyword": "app",
+            "line_number": 62,
+            "line_content": "COMMERCIAL APPEAL: - High-concept premise accessible to mainstream audiences",
+            "context_before": "- Environmental undertones about planetary survival",
+            "context_after": "- Star power of Gosling-Stone reunion after La La Land success"
+          },
+          {
+            "keyword": "app",
+            "line_number": 66,
+            "line_content": "- International appeal with universal themes",
+            "context_before": "- IMAX premium ticket sales potential",
+            "context_after": "- Franchise potential for sequels and expanded universe"
+          },
+          {
+            "keyword": "app",
+            "line_number": 84,
+            "line_content": "KANE: The implications are exactly what concern me. What happens when consciousness isn't bound by physical death?",
+            "context_before": "MARCUS: Director Kane, we're on the verge of solving human mortality. The power consumption is irrelevant compared to the implications.",
+            "context_after": "The holographic display shows complex quantum equations floating in space. Visual effects showcase particle interactions that look both beautiful and ominous."
+          },
+          {
+            "keyword": "app",
+            "line_number": 99,
+            "line_content": "SARAH: We can't. The quantum entanglement has reached critical mass. If we interrupt the process now, the consciousness trapped in quantum state will be lost forever.",
+            "context_before": "KANE: Shut it down. Now.",
+            "context_after": "MARCUS: Whose consciousness?"
+          },
+          {
+            "keyword": "app",
+            "line_number": 107,
+            "line_content": "Multiple versions of the facility become visible, overlapping like double-exposed photographs",
+            "context_before": "Through the laboratory windows, reality begins to shimmer",
+            "context_after": "REEVES: The quantum tunnels are multiplying. We're seeing into alternate versions of our reality."
+          },
+          {
+            "keyword": "app",
+            "line_number": 112,
+            "line_content": "KANE: This discovery could destroy humanity. Do you see what's happening outside?",
+            "context_before": "MARCUS: You can't trap us here, Kane. This discovery belongs to humanity.",
+            "context_after": "Through the shimmering windows, they observe alternate versions of themselves in parallel laboratories"
+          },
+          {
+            "keyword": "app",
+            "line_number": 114,
+            "line_content": "Some versions appear to be in ruins, others show advanced civilizations, others show completely different evolutionary paths",
+            "context_before": "Through the shimmering windows, they observe alternate versions of themselves in parallel laboratories",
+            "context_after": "SARAH: (weakening as her consciousness exists in multiple states) Marcus, I can see all of them. Every possible version of our lives, our choices, our world."
+          },
+          {
+            "keyword": "app",
+            "line_number": 178,
+            "line_content": "- Best Director (Nolan's visionary approach)",
+            "context_before": "AWARDS POTENTIAL: - Best Picture (complex narrative, relevant themes)",
+            "context_after": "- Best Visual Effects (groundbreaking quantum visualization)"
+          },
+          {
+            "keyword": "app",
+            "line_number": 186,
+            "line_content": "- Best Director (Nolan's visionary approach)",
+            "context_before": "- Best Picture (complex narrative, relevant themes)",
+            "context_after": "- Best Visual Effects (groundbreaking quantum visualization)"
+          },
+          {
+            "keyword": "tech",
+            "line_number": 46,
+            "line_content": "TECHNICAL ACHIEVEMENTS: - Revolutionary quantum visualization effects (certain Oscar contender for Best Visual Effects)",
+            "context_before": "- Chemistry between leads comparable to La La Land reunion",
+            "context_after": "- Innovative cinematography using new camera techniques for zero-gravity sequences"
+          },
+          {
+            "keyword": "tech",
+            "line_number": 47,
+            "line_content": "- Innovative cinematography using new camera techniques for zero-gravity sequences",
+            "context_before": "TECHNICAL ACHIEVEMENTS: - Revolutionary quantum visualization effects (certain Oscar contender for Best Visual Effects)",
+            "context_after": "- Production design creates believable near-future laboratory environments"
+          },
+          {
+            "keyword": "tech",
+            "line_number": 51,
+            "line_content": "TECHNICAL ACHIEVEMENTS:",
+            "context_before": "- Practical effects preferred over CGI wherever possible",
+            "context_after": "- Revolutionary quantum visualization effects (certain Oscar contender for Best Visual Effects)"
+          },
+          {
+            "keyword": "tech",
+            "line_number": 53,
+            "line_content": "- Innovative cinematography using new camera techniques for zero-gravity sequences",
+            "context_before": "- Revolutionary quantum visualization effects (certain Oscar contender for Best Visual Effects)",
+            "context_after": "- Production design creates believable near-future laboratory environments"
+          },
+          {
+            "keyword": "tech",
+            "line_number": 166,
+            "line_content": "TECHNICAL CREDITS: Visual Effects Supervisor: Dennis Muren",
+            "context_before": "CREDITS SCENE: A young girl draws pictures of the aurora while her eyes glow with quantum energy, suggesting the next generation has inherited quantum consciousness abilities.",
+            "context_after": "Quantum Physics Consultant: Dr. Michio Kaku"
+          },
+          {
+            "keyword": "tech",
+            "line_number": 171,
+            "line_content": "TECHNICAL CREDITS:",
+            "context_before": "Film Editor: Lee Smith",
+            "context_after": "Visual Effects Supervisor: Dennis Muren"
+          }
+        ],
+        "total_keyword_occurrences": 16
+      },
+      {
+        "category": "fashion",
+        "brand": "StyleCraft Designer",
+        "description": "Fashion that speaks your language",
+        "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&h=300&fit=crop",
+        "matched_keywords": [
+          "style",
+          "designer"
+        ],
+        "relevance_score": 2,
+        "keyword_line_details": [
+          {
+            "keyword": "style",
+            "line_number": 32,
+            "line_content": "- Blade Runner 2049 cinematographic style and pacing",
+            "context_before": "- Interstellar-level scientific accuracy and emotional depth",
+            "context_after": "- The Matrix philosophical themes about reality"
+          },
+          {
+            "keyword": "designer",
+            "line_number": 168,
+            "line_content": "Production Designer: Guy Hendrix Dyas",
+            "context_before": "Quantum Physics Consultant: Dr. Michio Kaku",
+            "context_after": "Costume Designer: Jacqueline Durran"
+          },
+          {
+            "keyword": "designer",
+            "line_number": 169,
+            "line_content": "Costume Designer: Jacqueline Durran",
+            "context_before": "Production Designer: Guy Hendrix Dyas",
+            "context_after": "Film Editor: Lee Smith"
+          },
+          {
+            "keyword": "designer",
+            "line_number": 174,
+            "line_content": "Production Designer: Guy Hendrix Dyas",
+            "context_before": "Quantum Physics Consultant: Dr. Michio Kaku",
+            "context_after": "Costume Designer: Jacqueline Durran"
+          },
+          {
+            "keyword": "designer",
+            "line_number": 175,
+            "line_content": "Costume Designer: Jacqueline Durran",
+            "context_before": "Production Designer: Guy Hendrix Dyas",
+            "context_after": "Film Editor: Lee Smith"
+          }
+        ],
+        "total_keyword_occurrences": 5
+      },
+      {
+        "category": "phone",
+        "brand": "iPhone 15 Pro",
+        "description": "Innovation at your fingertips",
+        "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop",
+        "matched_keywords": [
+          "call"
+        ],
+        "relevance_score": 1,
+        "keyword_line_details": [
+          {
+            "keyword": "call",
+            "line_number": 139,
+            "line_content": "SARAH: (voice becoming distant) I can hear them. They're calling to me. Marcus, they've been alone for so long.",
+            "context_before": "Their expressions are both welcoming and desperate",
+            "context_after": "The emotional stakes heighten as the story explores themes of isolation, consciousness, and human connection across impossible circumstances"
+          },
+          {
+            "keyword": "call",
+            "line_number": 155,
+            "line_content": "Back in baseline reality, Kane and Reeves work frantically to stabilize the returning consciousnesses. The visual effects show souls returning to their bodies like reverse aurora.",
+            "context_before": "QUANTUM SARAH: A love that transcends dimensions.",
+            "context_after": "KANE: (to himself) Maybe some discoveries are worth the risk."
+          }
+        ],
+        "total_keyword_occurrences": 2
+      },
+      {
+        "category": "food",
+        "brand": "Fresh Market Organic",
+        "description": "Farm-fresh ingredients delivered to your door",
+        "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&h=300&fit=crop",
+        "matched_keywords": [
+          "eat"
+        ],
+        "relevance_score": 1,
+        "keyword_line_details": [
+          {
+            "keyword": "eat",
+            "line_number": 48,
+            "line_content": "- Production design creates believable near-future laboratory environments",
+            "context_before": "- Innovative cinematography using new camera techniques for zero-gravity sequences",
+            "context_after": "- Sound design incorporates actual quantum field recordings"
+          },
+          {
+            "keyword": "eat",
+            "line_number": 54,
+            "line_content": "- Production design creates believable near-future laboratory environments",
+            "context_before": "- Innovative cinematography using new camera techniques for zero-gravity sequences",
+            "context_after": "- Sound design incorporates actual quantum field recordings"
+          },
+          {
+            "keyword": "eat",
+            "line_number": 60,
+            "line_content": "- Themes of sacrifice for greater good",
+            "context_before": "- Examines ethics of quantum manipulation",
+            "context_after": "- Environmental undertones about planetary survival"
+          },
+          {
+            "keyword": "eat",
+            "line_number": 71,
+            "line_content": "The camera moves through corridors that stretch for miles beneath the Swiss countryside",
+            "context_before": "Sweeping aerial shots of the massive underground facility",
+            "context_after": "SARAH CHEN (Emma Stone): Voice-over with scientific gravitas and emotional undertone"
+          },
+          {
+            "keyword": "eat",
+            "line_number": 84,
+            "line_content": "KANE: The implications are exactly what concern me. What happens when consciousness isn't bound by physical death?",
+            "context_before": "MARCUS: Director Kane, we're on the verge of solving human mortality. The power consumption is irrelevant compared to the implications.",
+            "context_after": "The holographic display shows complex quantum equations floating in space. Visual effects showcase particle interactions that look both beautiful and ominous."
+          },
+          {
+            "keyword": "eat",
+            "line_number": 92,
+            "line_content": "REEVES: We have a problem. The quantum field is creating resonance with the Earth's magnetic field. We're seeing aurora activity as far south as Rome.",
+            "context_before": "REEVES (Michael Shannon) rushes in with urgent data",
+            "context_after": "SARAH: That's impossible. Our calculations showed minimal electromagnetic interference."
+          },
+          {
+            "keyword": "eat",
+            "line_number": 94,
+            "line_content": "REEVES: The calculations were wrong. We're not just transferring consciousness - we're creating quantum tunnels through spacetime itself.",
+            "context_before": "SARAH: That's impossible. Our calculations showed minimal electromagnetic interference.",
+            "context_after": "Visual spectacular: The laboratory windows reveal aurora borealis dancing across the Swiss sky in broad daylight"
+          },
+          {
+            "keyword": "eat",
+            "line_number": 124,
+            "line_content": "Oscar Isaac's performance reveals genuine care beneath institutional ruthlessness",
+            "context_before": "The revelation that Kane has hidden knowledge adds layers to his character",
+            "context_after": "KANE: I've seen this before. Classified research, twenty years ago. The consciousness transfer works, but it requires an anchor in baseline reality."
+          }
+        ],
+        "total_keyword_occurrences": 8
+      }
+    ],
+    "script_with_ads": [
+      {
+        "type": "script_line",
+        "content": "QUANTUM HORIZON",
+        "line_number": 1
+      },
+      {
+        "type": "script_line",
+        "content": "Production Budget: $180 Million",
+        "line_number": 2
+      },
+      {
+        "type": "script_line",
+        "content": "Director: Christopher Nolan",
+        "line_number": 3
+      },
+      {
+        "type": "script_line",
+        "content": "Cinematographer: Roger Deakins  ",
+        "line_number": 4
+      },
+      {
+        "type": "script_line",
+        "content": "Original Score: Hans Zimmer",
+        "line_number": 5
+      },
+      {
+        "type": "script_line",
+        "content": "Visual Effects: ILM (Industrial Light & Magic)",
+        "line_number": 6
+      },
+      {
+        "type": "script_line",
+        "content": "Stars: Ryan Gosling, Emma Stone, Oscar Isaac",
+        "line_number": 7
+      },
+      {
+        "type": "ad",
+        "content": {
+          "brand": "Tesla Model S",
+          "description": "Experience the future of driving with electric luxury",
+          "image": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=400&h=300&fit=crop",
+          "category": "car",
+          "triggered_by_line": 7,
+          "triggered_keywords": [
+            "car"
+          ]
+        }
+      },
+      {
+        "type": "script_line",
+        "content": "PRODUCTION NOTES: - Shot on 70mm IMAX cameras for maximum visual impact",
+        "line_number": 8
+      },
+      {
+        "type": "script_line",
+        "content": "- Groundbreaking quantum physics visualizations using practical effects combined with cutting-edge CGI",
+        "line_number": 9
+      },
+      {
+        "type": "script_line",
+        "content": "- 6-month pre-production with quantum physicists as consultants",
+        "line_number": 10
+      },
+      {
+        "type": "script_line",
+        "content": "- Locations include CERN laboratory, Iceland glaciers, and custom-built rotating space station sets",
+        "line_number": 11
+      },
+      {
+        "type": "script_line",
+        "content": "- Original orchestral score recorded with 100-piece orchestra",
+        "line_number": 12
+      },
+      {
+        "type": "script_line",
+        "content": "- Target audience: PG-13 for sci-fi themes and intense action sequences",
+        "line_number": 13
+      },
+      {
+        "type": "script_line",
+        "content": "- Expected runtime: 148 minutes",
+        "line_number": 14
+      },
+      {
+        "type": "script_line",
+        "content": "- Test screening scores: 8.2/10 average, 91% would recommend",
+        "line_number": 15
+      },
+      {
+        "type": "script_line",
+        "content": "PRODUCTION NOTES:",
+        "line_number": 16
+      },
+      {
+        "type": "script_line",
+        "content": "- Shot on 70mm IMAX cameras for maximum visual impact",
+        "line_number": 17
+      },
+      {
+        "type": "script_line",
+        "content": "- Groundbreaking quantum physics visualizations using practical effects combined with cutting-edge CGI",
+        "line_number": 18
+      },
+      {
+        "type": "script_line",
+        "content": "- 6-month pre-production with quantum physicists as consultants",
+        "line_number": 19
+      },
+      {
+        "type": "script_line",
+        "content": "- Locations include CERN laboratory, Iceland glaciers, and custom-built rotating space station sets",
+        "line_number": 20
+      },
+      {
+        "type": "script_line",
+        "content": "- Original orchestral score recorded with 100-piece orchestra",
+        "line_number": 21
+      },
+      {
+        "type": "script_line",
+        "content": "- Target audience: PG-13 for sci-fi themes and intense action sequences",
+        "line_number": 22
+      },
+      {
+        "type": "script_line",
+        "content": "- Expected runtime: 148 minutes",
+        "line_number": 23
+      },
+      {
+        "type": "script_line",
+        "content": "- Test screening scores: 8.2/10 average, 91% would recommend",
+        "line_number": 24
+      },
+      {
+        "type": "script_line",
+        "content": "GENRE ELEMENTS: - Hard science fiction with realistic quantum mechanics",
+        "line_number": 25
+      },
+      {
+        "type": "script_line",
+        "content": "- Philosophical thriller exploring consciousness and reality",
+        "line_number": 26
+      },
+      {
+        "type": "script_line",
+        "content": "- Action sequences involving zero-gravity combat and chase scenes  ",
+        "line_number": 27
+      },
+      {
+        "type": "script_line",
+        "content": "- Emotional drama centered on sacrifice and human connection",
+        "line_number": 28
+      },
+      {
+        "type": "script_line",
+        "content": "- Mystery elements as characters uncover conspiracy",
+        "line_number": 29
+      },
+      {
+        "type": "script_line",
+        "content": "COMPARABLE FILMS: - Similar to Inception in complexity and visual spectacle",
+        "line_number": 30
+      },
+      {
+        "type": "script_line",
+        "content": "- Interstellar-level scientific accuracy and emotional depth  ",
+        "line_number": 31
+      },
+      {
+        "type": "script_line",
+        "content": "- Blade Runner 2049 cinematographic style and pacing",
+        "line_number": 32
+      },
+      {
+        "type": "ad",
+        "content": {
+          "brand": "StyleCraft Designer",
+          "description": "Fashion that speaks your language",
+          "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&h=300&fit=crop",
+          "category": "fashion",
+          "triggered_by_line": 32,
+          "triggered_keywords": [
+            "style"
+          ]
+        }
+      },
+      {
+        "type": "script_line",
+        "content": "- The Matrix philosophical themes about reality",
+        "line_number": 33
+      },
+      {
+        "type": "script_line",
+        "content": "- Arrival's intelligent approach to sci-fi concepts",
+        "line_number": 34
+      },
+      {
+        "type": "ad",
+        "content": {
+          "brand": "TechnoGadget Pro",
+          "description": "Cutting-edge technology for modern life",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=300&fit=crop",
+          "category": "technology",
+          "triggered_by_line": 34,
+          "triggered_keywords": [
+            "app"
+          ]
+        }
+      },
+      {
+        "type": "script_line",
+        "content": "CAST PERFORMANCES: - Ryan Gosling delivers career-defining performance as Dr. Marcus Webb",
+        "line_number": 35
+      },
+      {
+        "type": "script_line",
+        "content": "- Emma Stone provides emotional anchor as quantum physicist Dr. Sarah Chen",
+        "line_number": 36
+      },
+      {
+        "type": "script_line",
+        "content": "- Oscar Isaac brings gravitas as morally ambiguous Director Kane",
+        "line_number": 37
+      },
+      {
+        "type": "script_line",
+        "content": "- Supporting cast includes veteran actors Michael Shannon and Tilda Swinton",
+        "line_number": 38
+      },
+      {
+        "type": "script_line",
+        "content": "- Chemistry between leads comparable to La La Land reunion",
+        "line_number": 39
+      },
+      {
+        "type": "script_line",
+        "content": "CAST PERFORMANCES:",
+        "line_number": 40
+      },
+      {
+        "type": "script_line",
+        "content": "- Ryan Gosling delivers career-defining performance as Dr. Marcus Webb",
+        "line_number": 41
+      },
+      {
+        "type": "script_line",
+        "content": "- Emma Stone provides emotional anchor as quantum physicist Dr. Sarah Chen",
+        "line_number": 42
+      },
+      {
+        "type": "script_line",
+        "content": "- Oscar Isaac brings gravitas as morally ambiguous Director Kane",
+        "line_number": 43
+      },
+      {
+        "type": "script_line",
+        "content": "- Supporting cast includes veteran actors Michael Shannon and Tilda Swinton",
+        "line_number": 44
+      },
+      {
+        "type": "script_line",
+        "content": "- Chemistry between leads comparable to La La Land reunion",
+        "line_number": 45
+      },
+      {
+        "type": "script_line",
+        "content": "TECHNICAL ACHIEVEMENTS: - Revolutionary quantum visualization effects (certain Oscar contender for Best Visual Effects)",
+        "line_number": 46
+      },
+      {
+        "type": "script_line",
+        "content": "- Innovative cinematography using new camera techniques for zero-gravity sequences",
+        "line_number": 47
+      },
+      {
+        "type": "script_line",
+        "content": "- Production design creates believable near-future laboratory environments",
+        "line_number": 48
+      },
+      {
+        "type": "ad",
+        "content": {
+          "brand": "Fresh Market Organic",
+          "description": "Farm-fresh ingredients delivered to your door",
+          "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&h=300&fit=crop",
+          "category": "food",
+          "triggered_by_line": 48,
+          "triggered_keywords": [
+            "eat"
+          ]
+        }
+      },
+      {
+        "type": "script_line",
+        "content": "- Sound design incorporates actual quantum field recordings",
+        "line_number": 49
+      },
+      {
+        "type": "script_line",
+        "content": "- Practical effects preferred over CGI wherever possible",
+        "line_number": 50
+      },
+      {
+        "type": "script_line",
+        "content": "TECHNICAL ACHIEVEMENTS:",
+        "line_number": 51
+      },
+      {
+        "type": "script_line",
+        "content": "- Revolutionary quantum visualization effects (certain Oscar contender for Best Visual Effects)",
+        "line_number": 52
+      },
+      {
+        "type": "script_line",
+        "content": "- Innovative cinematography using new camera techniques for zero-gravity sequences",
+        "line_number": 53
+      },
+      {
+        "type": "script_line",
+        "content": "- Production design creates believable near-future laboratory environments",
+        "line_number": 54
+      },
+      {
+        "type": "script_line",
+        "content": "- Sound design incorporates actual quantum field recordings",
+        "line_number": 55
+      },
+      {
+        "type": "script_line",
+        "content": "- Practical effects preferred over CGI wherever possible",
+        "line_number": 56
+      },
+      {
+        "type": "script_line",
+        "content": "THEMATIC DEPTH: - Explores consciousness transfer and identity",
+        "line_number": 57
+      },
+      {
+        "type": "script_line",
+        "content": "- Questions nature of reality and simulation theory  ",
+        "line_number": 58
+      },
+      {
+        "type": "script_line",
+        "content": "- Examines ethics of quantum manipulation",
+        "line_number": 59
+      },
+      {
+        "type": "script_line",
+        "content": "- Themes of sacrifice for greater good",
+        "line_number": 60
+      },
+      {
+        "type": "script_line",
+        "content": "- Environmental undertones about planetary survival",
+        "line_number": 61
+      },
+      {
+        "type": "script_line",
+        "content": "COMMERCIAL APPEAL: - High-concept premise accessible to mainstream audiences",
+        "line_number": 62
+      },
+      {
+        "type": "script_line",
+        "content": "- Star power of Gosling-Stone reunion after La La Land success",
+        "line_number": 63
+      },
+      {
+        "type": "script_line",
+        "content": "- Christopher Nolan's proven track record (Inception: $836M, Interstellar: $701M)",
+        "line_number": 64
+      },
+      {
+        "type": "script_line",
+        "content": "- IMAX premium ticket sales potential",
+        "line_number": 65
+      },
+      {
+        "type": "script_line",
+        "content": "- International appeal with universal themes",
+        "line_number": 66
+      },
+      {
+        "type": "script_line",
+        "content": "- Franchise potential for sequels and expanded universe",
+        "line_number": 67
+      },
+      {
+        "type": "script_line",
+        "content": "FADE IN:",
+        "line_number": 68
+      },
+      {
+        "type": "script_line",
+        "content": "EXT. CERN PARTICLE ACCELERATOR - DAWN",
+        "line_number": 69
+      },
+      {
+        "type": "script_line",
+        "content": "Sweeping aerial shots of the massive underground facility",
+        "line_number": 70
+      },
+      {
+        "type": "script_line",
+        "content": "The camera moves through corridors that stretch for miles beneath the Swiss countryside",
+        "line_number": 71
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH CHEN (Emma Stone): Voice-over with scientific gravitas and emotional undertone",
+        "line_number": 72
+      },
+      {
+        "type": "script_line",
+        "content": "): They say that quantum particles exist in multiple states simultaneously until observed",
+        "line_number": 73
+      },
+      {
+        "type": "script_line",
+        "content": "What they don't tell you is that consciousness might work the same way",
+        "line_number": 74
+      },
+      {
+        "type": "script_line",
+        "content": "INT. QUANTUM LABORATORY - CONTINUOUS",
+        "line_number": 75
+      },
+      {
+        "type": "script_line",
+        "content": "State-of-the-art laboratory with holographic displays showing particle interactions",
+        "line_number": 76
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS WEBB (Ryan Gosling) manipulates quantum fields with gesture-controlled interfaces",
+        "line_number": 77
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: The entanglement is stable across fourteen dimensions. Sarah, we're actually doing it.",
+        "line_number": 78
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: (monitoring readouts) Consciousness transfer at 97% fidelity. Marcus, this is beyond anything we theorized.",
+        "line_number": 79
+      },
+      {
+        "type": "script_line",
+        "content": "DIRECTOR KANE (Oscar Isaac) enters, his presence immediately shifting the room's energy. His character represents institutional authority with hidden agendas.",
+        "line_number": 80
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: Dr. Webb, the oversight committee is concerned about the energy requirements. You're drawing power equivalent to a small city.",
+        "line_number": 81
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: Director Kane, we're on the verge of solving human mortality. The power consumption is irrelevant compared to the implications.",
+        "line_number": 82
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: Director Kane, we're on the verge of solving human mortality. The power consumption is irrelevant compared to the implications.",
+        "line_number": 83
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: The implications are exactly what concern me. What happens when consciousness isn't bound by physical death?",
+        "line_number": 84
+      },
+      {
+        "type": "script_line",
+        "content": "The holographic display shows complex quantum equations floating in space. Visual effects showcase particle interactions that look both beautiful and ominous.",
+        "line_number": 85
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: We've run every simulation. The quantum substrate can maintain consciousness indefinitely while the original neural pathways remain intact.",
+        "line_number": 86
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: It's not about living forever, Kane. It's about preserving knowledge, experience, wisdom. Imagine Einstein's mind still contributing to physics, or Gandhi's thoughts on peace.",
+        "line_number": 87
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: Or imagine every dictator and war criminal achieving immortality.",
+        "line_number": 88
+      },
+      {
+        "type": "script_line",
+        "content": "Thunder of machinery as the particle accelerator powers up",
+        "line_number": 89
+      },
+      {
+        "type": "script_line",
+        "content": "The sound design builds tension while showcasing the massive scale of the operation",
+        "line_number": 90
+      },
+      {
+        "type": "script_line",
+        "content": "REEVES (Michael Shannon) rushes in with urgent data",
+        "line_number": 91
+      },
+      {
+        "type": "script_line",
+        "content": "REEVES: We have a problem. The quantum field is creating resonance with the Earth's magnetic field. We're seeing aurora activity as far south as Rome.",
+        "line_number": 92
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: That's impossible. Our calculations showed minimal electromagnetic interference.",
+        "line_number": 93
+      },
+      {
+        "type": "script_line",
+        "content": "REEVES: The calculations were wrong. We're not just transferring consciousness - we're creating quantum tunnels through spacetime itself.",
+        "line_number": 94
+      },
+      {
+        "type": "script_line",
+        "content": "Visual spectacular: The laboratory windows reveal aurora borealis dancing across the Swiss sky in broad daylight",
+        "line_number": 95
+      },
+      {
+        "type": "script_line",
+        "content": "The effect is beautiful but clearly unnatural",
+        "line_number": 96
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: (realizing the implications) We're not just moving consciousness between states. We're opening doorways between parallel realities.",
+        "line_number": 97
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: Shut it down. Now.",
+        "line_number": 98
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: We can't. The quantum entanglement has reached critical mass. If we interrupt the process now, the consciousness trapped in quantum state will be lost forever.",
+        "line_number": 99
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: Whose consciousness?",
+        "line_number": 100
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: (pause) Mine. I was the test subject.",
+        "line_number": 101
+      },
+      {
+        "type": "script_line",
+        "content": "The emotional weight hits as Marcus realizes Sarah has risked everything for their research",
+        "line_number": 102
+      },
+      {
+        "type": "script_line",
+        "content": "The camera captures intimate close-ups showcasing the actors' chemistry and dramatic range",
+        "line_number": 103
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: Sarah, what have you done?",
+        "line_number": 104
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: What we agreed was necessary. One of us had to go first.",
+        "line_number": 105
+      },
+      {
+        "type": "script_line",
+        "content": "Through the laboratory windows, reality begins to shimmer",
+        "line_number": 106
+      },
+      {
+        "type": "script_line",
+        "content": "Multiple versions of the facility become visible, overlapping like double-exposed photographs",
+        "line_number": 107
+      },
+      {
+        "type": "script_line",
+        "content": "REEVES: The quantum tunnels are multiplying. We're seeing into alternate versions of our reality.",
+        "line_number": 108
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: (into radio) This is Director Kane. Initiate Protocol Seven. Full facility lockdown.",
+        "line_number": 109
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: (into radio) This is Director Kane. Initiate Protocol Seven. Full facility lockdown.",
+        "line_number": 110
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: You can't trap us here, Kane. This discovery belongs to humanity.",
+        "line_number": 111
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: This discovery could destroy humanity. Do you see what's happening outside?",
+        "line_number": 112
+      },
+      {
+        "type": "script_line",
+        "content": "Through the shimmering windows, they observe alternate versions of themselves in parallel laboratories",
+        "line_number": 113
+      },
+      {
+        "type": "script_line",
+        "content": "Some versions appear to be in ruins, others show advanced civilizations, others show completely different evolutionary paths",
+        "line_number": 114
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: (weakening as her consciousness exists in multiple states) Marcus, I can see all of them. Every possible version of our lives, our choices, our world.",
+        "line_number": 115
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: Focus on this reality, Sarah. Focus on my voice.",
+        "line_number": 116
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: In one reality, we never met. In another, the world ended in nuclear war. In another, humanity transcended physical existence millennia ago.",
+        "line_number": 117
+      },
+      {
+        "type": "script_line",
+        "content": "The visual effects showcase consciousness as flowing quantum energy, beautiful and terrifying. Sarah's physical form begins to flicker between states.",
+        "line_number": 118
+      },
+      {
+        "type": "script_line",
+        "content": "REEVES: The resonance is increasing. We're starting to merge with alternate realities.",
+        "line_number": 119
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: (determined) If we can't shut it down, we contain it. Marcus, help me recalibrate the field generators.",
+        "line_number": 120
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: Why should I trust you?",
+        "line_number": 121
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: Because Sarah is dying, and I'm the only one who knows how to save her.",
+        "line_number": 122
+      },
+      {
+        "type": "script_line",
+        "content": "The revelation that Kane has hidden knowledge adds layers to his character",
+        "line_number": 123
+      },
+      {
+        "type": "script_line",
+        "content": "Oscar Isaac's performance reveals genuine care beneath institutional ruthlessness",
+        "line_number": 124
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: I've seen this before. Classified research, twenty years ago. The consciousness transfer works, but it requires an anchor in baseline reality.",
+        "line_number": 125
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: (voice echoing from multiple realities) Marcus, I can feel myself spreading across infinite possibilities. It's beautiful and terrifying.",
+        "line_number": 126
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: What kind of anchor?",
+        "line_number": 127
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: Quantum entanglement with another consciousness. Someone has to join her in the quantum state and guide her back.",
+        "line_number": 128
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: (without hesitation) Then I'm going in.",
+        "line_number": 129
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: Marcus, no. If you join me and we both get lost, there's no one left to operate the equipment.",
+        "line_number": 130
+      },
+      {
+        "type": "script_line",
+        "content": "REEVES: I'll stay. I can manage the quantum field stabilizers.",
+        "line_number": 131
+      },
+      {
+        "type": "script_line",
+        "content": "The team dynamic showcases each character's heroic qualities",
+        "line_number": 132
+      },
+      {
+        "type": "script_line",
+        "content": "The dialogue reveals character depth while advancing the high-concept plot",
+        "line_number": 133
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: (conflicted) There's something else you need to know. This isn't the first attempt at consciousness transfer. The previous subjects... they're still out there, in quantum space.",
+        "line_number": 134
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: What are you saying?",
+        "line_number": 135
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: We're not alone in the quantum realm. There are other minds, from failed experiments. They've been waiting.",
+        "line_number": 136
+      },
+      {
+        "type": "script_line",
+        "content": "Suddenly, the holographic displays show faces - previous test subjects who have existed in quantum consciousness for decades",
+        "line_number": 137
+      },
+      {
+        "type": "script_line",
+        "content": "Their expressions are both welcoming and desperate",
+        "line_number": 138
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: (voice becoming distant) I can hear them. They're calling to me. Marcus, they've been alone for so long.",
+        "line_number": 139
+      },
+      {
+        "type": "ad",
+        "content": {
+          "brand": "iPhone 15 Pro",
+          "description": "Innovation at your fingertips",
+          "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop",
+          "category": "phone",
+          "triggered_by_line": 139,
+          "triggered_keywords": [
+            "call"
+          ]
+        }
+      },
+      {
+        "type": "script_line",
+        "content": "The emotional stakes heighten as the story explores themes of isolation, consciousness, and human connection across impossible circumstances",
+        "line_number": 140
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: (making his decision) Activating secondary consciousness transfer. I'm joining the quantum state.",
+        "line_number": 141
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: Marcus, wait-",
+        "line_number": 142
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: Sarah, I'm coming for you.",
+        "line_number": 143
+      },
+      {
+        "type": "script_line",
+        "content": "The visual climax: Marcus's consciousness transfers into the quantum realm",
+        "line_number": 144
+      },
+      {
+        "type": "script_line",
+        "content": "The laboratory fills with impossible geometries as reality bends around the quantum field",
+        "line_number": 145
+      },
+      {
+        "type": "script_line",
+        "content": "In the quantum space, Marcus and Sarah exist as pure consciousness, surrounded by the aurora-like manifestations of quantum possibility",
+        "line_number": 146
+      },
+      {
+        "type": "script_line",
+        "content": "QUANTUM SARAH: You came for me.",
+        "line_number": 147
+      },
+      {
+        "type": "script_line",
+        "content": "QUANTUM MARCUS: Always.",
+        "line_number": 148
+      },
+      {
+        "type": "script_line",
+        "content": "They embrace as beings of pure thought and energy, while around them, the lost consciousness of previous experiments reach out for connection",
+        "line_number": 149
+      },
+      {
+        "type": "script_line",
+        "content": "QUANTUM MARCUS: We can save them all. Bring everyone back to baseline reality.",
+        "line_number": 150
+      },
+      {
+        "type": "script_line",
+        "content": "QUANTUM SARAH: But someone has to stay to anchor the quantum field. To keep the doorway open.",
+        "line_number": 151
+      },
+      {
+        "type": "script_line",
+        "content": "The sacrifice theme reaches its crescendo as they realize one consciousness must remain in quantum state to save the others",
+        "line_number": 152
+      },
+      {
+        "type": "script_line",
+        "content": "QUANTUM MARCUS: Then we take turns. Shifts across eternity.",
+        "line_number": 153
+      },
+      {
+        "type": "script_line",
+        "content": "QUANTUM SARAH: A love that transcends dimensions.",
+        "line_number": 154
+      },
+      {
+        "type": "script_line",
+        "content": "Back in baseline reality, Kane and Reeves work frantically to stabilize the returning consciousnesses. The visual effects show souls returning to their bodies like reverse aurora.",
+        "line_number": 155
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: (to himself) Maybe some discoveries are worth the risk.",
+        "line_number": 156
+      },
+      {
+        "type": "script_line",
+        "content": "The consciousnesses of all previous subjects return to cloned bodies prepared by Kane's secret program",
+        "line_number": 157
+      },
+      {
+        "type": "script_line",
+        "content": "Sarah and Marcus return last, forever changed by their quantum experience",
+        "line_number": 158
+      },
+      {
+        "type": "script_line",
+        "content": "SARAH: (back in physical form) We did it. Everyone's safe.",
+        "line_number": 159
+      },
+      {
+        "type": "script_line",
+        "content": "MARCUS: And we've opened a new chapter in human evolution.",
+        "line_number": 160
+      },
+      {
+        "type": "script_line",
+        "content": "KANE: The question is: are we ready for it?",
+        "line_number": 161
+      },
+      {
+        "type": "script_line",
+        "content": "The film ends with a sweeping shot of Earth from space, where aurora patterns now permanently dance around the planet - a sign that the quantum realm has become accessible to humanity",
+        "line_number": 162
+      },
+      {
+        "type": "script_line",
+        "content": "): Consciousness, like quantum particles, exists in infinite states",
+        "line_number": 163
+      },
+      {
+        "type": "script_line",
+        "content": "We just learned how to observe them all",
+        "line_number": 164
+      },
+      {
+        "type": "script_line",
+        "content": "CREDITS SCENE: A young girl draws pictures of the aurora while her eyes glow with quantum energy, suggesting the next generation has inherited quantum consciousness abilities.",
+        "line_number": 165
+      },
+      {
+        "type": "script_line",
+        "content": "TECHNICAL CREDITS: Visual Effects Supervisor: Dennis Muren",
+        "line_number": 166
+      },
+      {
+        "type": "script_line",
+        "content": "Quantum Physics Consultant: Dr. Michio Kaku  ",
+        "line_number": 167
+      },
+      {
+        "type": "script_line",
+        "content": "Production Designer: Guy Hendrix Dyas",
+        "line_number": 168
+      },
+      {
+        "type": "script_line",
+        "content": "Costume Designer: Jacqueline Durran",
+        "line_number": 169
+      },
+      {
+        "type": "script_line",
+        "content": "Film Editor: Lee Smith",
+        "line_number": 170
+      },
+      {
+        "type": "script_line",
+        "content": "TECHNICAL CREDITS:",
+        "line_number": 171
+      },
+      {
+        "type": "script_line",
+        "content": "Visual Effects Supervisor: Dennis Muren",
+        "line_number": 172
+      },
+      {
+        "type": "script_line",
+        "content": "Quantum Physics Consultant: Dr. Michio Kaku  ",
+        "line_number": 173
+      },
+      {
+        "type": "script_line",
+        "content": "Production Designer: Guy Hendrix Dyas",
+        "line_number": 174
+      },
+      {
+        "type": "script_line",
+        "content": "Costume Designer: Jacqueline Durran",
+        "line_number": 175
+      },
+      {
+        "type": "script_line",
+        "content": "Film Editor: Lee Smith",
+        "line_number": 176
+      },
+      {
+        "type": "script_line",
+        "content": "AWARDS POTENTIAL: - Best Picture (complex narrative, relevant themes)",
+        "line_number": 177
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Director (Nolan's visionary approach)",
+        "line_number": 178
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Visual Effects (groundbreaking quantum visualization)",
+        "line_number": 179
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Cinematography (innovative camera work)",
+        "line_number": 180
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Original Score (Hans Zimmer orchestral composition)",
+        "line_number": 181
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Actor (Ryan Gosling's transformative performance)",
+        "line_number": 182
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Actress (Emma Stone's emotional depth)",
+        "line_number": 183
+      },
+      {
+        "type": "script_line",
+        "content": "AWARDS POTENTIAL:",
+        "line_number": 184
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Picture (complex narrative, relevant themes)",
+        "line_number": 185
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Director (Nolan's visionary approach)",
+        "line_number": 186
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Visual Effects (groundbreaking quantum visualization)",
+        "line_number": 187
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Cinematography (innovative camera work)",
+        "line_number": 188
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Original Score (Hans Zimmer orchestral composition)",
+        "line_number": 189
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Actor (Ryan Gosling's transformative performance)",
+        "line_number": 190
+      },
+      {
+        "type": "script_line",
+        "content": "- Best Actress (Emma Stone's emotional depth)",
+        "line_number": 191
+      },
+      {
+        "type": "script_line",
+        "content": "BOX OFFICE PROJECTIONS: - Opening weekend: $85-120 million domestic",
+        "line_number": 192
+      },
+      {
+        "type": "script_line",
+        "content": "- Total domestic: $280-350 million",
+        "line_number": 193
+      },
+      {
+        "type": "script_line",
+        "content": "- International: $450-600 million  ",
+        "line_number": 194
+      },
+      {
+        "type": "script_line",
+        "content": "- Total worldwide: $730-950 million",
+        "line_number": 195
+      },
+      {
+        "type": "script_line",
+        "content": "- IMAX premium format adds $80-120 million",
+        "line_number": 196
+      },
+      {
+        "type": "script_line",
+        "content": "- Comparable to Inception ($836M) and Interstellar ($701M)",
+        "line_number": 197
+      }
+    ]
+  },
+  "award_potential": {
+    "overall": "Medium",
+    "confidence": "55% confidence",
+    "category_breakdown": [
+      "Best Visual Effects: 45%",
+      "Best Cinematography: 38%",
+      "Best Original Score: 32%"
+    ]
+  },
+  "similar_movies": [
+    {
+      "title": "Inception",
+      "genre": "Sci-Fi"
+    },
+    {
+      "title": "Interstellar",
+      "genre": "Sci-Fi"
+    },
+    {
+      "title": "Blade Runner 2049",
+      "genre": "Sci-Fi"
+    }
+  ]
+}
